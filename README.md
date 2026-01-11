@@ -10,5 +10,5 @@ I'm an aspiring **AI & Data Engineer** from **Medi-Caps University**, passionate
 **🛠 Languages and Tools:**
 `Python` `SQL` `LangChain` `Tableau` `Pandas` `Git` `Streamlit`
 
-**📈 GitHub Stats**
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=tejassingh1505&show_icons=true&theme=radical)
+**🔥 GitHub Stats**
+![Tejas's GitHub stats](https://github-readme-streak-stats.herokuapp.com/?user=tejassingh1505&theme=radical)
